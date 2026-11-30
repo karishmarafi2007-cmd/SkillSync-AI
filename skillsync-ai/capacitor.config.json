@@ -1,0 +1,9 @@
+{
+  "appId": "com.skillsyncai.app",
+  "appName": "SkillSync AI",
+  "webDir": "dist",
+  "backgroundColor": "#F4F7FB",
+  "server": {
+    "androidScheme": "https"
+  }
+}
